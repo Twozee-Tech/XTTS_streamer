@@ -1,0 +1,9 @@
+venv/
+venv-*/
+__pycache__/
+*.pyc
+*.wav
+*.pt
+*.raw
+/voices/
+/tmp/
